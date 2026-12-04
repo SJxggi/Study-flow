@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#171b16"/>
+      <stop offset="1" stop-color="#303b2d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#a8bd91" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#a8bd91" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#30392d"/>
+      <stop offset="1" stop-color="#222a21"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="560" rx="34" fill="url(#bg)"/>
+  <circle cx="1260" cy="100" r="420" fill="url(#glow)"/>
+  <circle cx="170" cy="500" r="300" fill="url(#glow)" opacity=".55"/>
+  <g opacity=".13" stroke="#dce8d0" fill="none">
+    <path d="M0 110H1600M0 220H1600M0 330H1600M0 440H1600"/>
+    <path d="M200 0V560M400 0V560M600 0V560M800 0V560M1000 0V560M1200 0V560M1400 0V560"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="112" y="180" fill="#dce8d0" font-size="25" letter-spacing="7">YOUR PERSONAL STUDY SPACE</text>
+    <text x="105" y="292" fill="#f3f2e9" font-size="100" font-weight="700" letter-spacing="-4">StudyFlow</text>
+    <text x="115" y="355" fill="#b9c8aa" font-size="29">Make room for deep focus.</text>
+    <rect x="112" y="410" width="245" height="58" rx="29" fill="#a8bd91"/>
+    <text x="234" y="448" text-anchor="middle" fill="#20271e" font-size="20" font-weight="700" letter-spacing="2">PLAN · FOCUS · GROW</text>
+  </g>
+  <g transform="translate(900 92)">
+    <rect width="570" height="370" rx="25" fill="url(#panel)" stroke="#87977a" stroke-opacity=".5"/>
+    <text x="38" y="55" fill="#e8eddf" font-family="Arial" font-size="19" letter-spacing="2">TODAY'S OVERVIEW</text>
+    <text x="38" y="112" fill="#f4f2e8" font-family="Arial" font-size="42" font-weight="700">A little progress</text>
+    <text x="38" y="151" fill="#b9c8aa" font-family="Arial" font-size="20">adds up every day.</text>
+    <rect x="38" y="190" width="494" height="12" rx="6" fill="#111710"/>
+    <rect x="38" y="190" width="310" height="12" rx="6" fill="#a8bd91"/>
+    <g font-family="Arial">
+      <text x="38" y="247" fill="#a8bd91" font-size="17">FOCUS TIME</text>
+      <text x="38" y="295" fill="#f4f2e8" font-size="38" font-weight="700">02h 35m</text>
+      <text x="300" y="247" fill="#a8bd91" font-size="17">SESSIONS</text>
+      <text x="300" y="295" fill="#f4f2e8" font-size="38" font-weight="700">04</text>
+    </g>
+    <path d="M38 325H532" stroke="#84937a" stroke-opacity=".35"/>
+    <text x="38" y="350" fill="#c6d1bb" font-family="Arial" font-size="16">Stay consistent. Keep showing up.</text>
+  </g>
+</svg>
