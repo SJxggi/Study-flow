@@ -84,7 +84,7 @@ If your default branch is named `master`, select `master` instead of
 ## 📁 Project structure
 
 ``` text
-Study-flow-2.0/
+Study-flow/
 ├── index.html
 ├── style.css
 ├── script.js
