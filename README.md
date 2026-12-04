@@ -1,12 +1,12 @@
 <p align="center">
   <img src="assets/studyflow-banner.svg" alt="StudyFlow Banner" width="100%">
 </p>
-[![Made with
-HTML](https://img.shields.io/badge/HTML-%20structure-E76F51?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS-styling-5686C5?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-interactions-D7B95B?style=flat-square&logo=javascript&logoColor=171717)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Responsive](https://img.shields.io/badge/Layout-responsive-829D6C?style=flat-square)](#)
-
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML-Structure-E76F51?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-Styling-5686C5?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
+  <img src="https://img.shields.io/badge/JavaScript-Interactions-D7B95B?style=for-the-badge&logo=javascript&logoColor=171717" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Layout-Responsive-829D6C?style=for-the-badge" alt="Responsive">
+</p>
 **A calm, minimalist study dashboard to help you plan a session, stay
 focused and keep track of your progress.**
 :::
