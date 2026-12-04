@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11130f">
+  <title>StudyFlow — Your quiet study space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">s.</span><span>studyflow<span class="brand-dot">.</span></span></a>
+      <div class="top-right"><span class="live-dot"></span><span id="todayLabel">YOUR STUDY SPACE</span><button class="icon-button" id="themeToggle" aria-label="Toggle theme">◐</button></div>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">A LITTLE PROGRESS, EVERY DAY</p>
+        <h1>Make room<br>for <em>deep focus.</em></h1>
+        <p class="hero-copy">A calm corner of the internet, made for your next big idea.</p>
+      </div>
+      <div class="hero-note"><span class="note-pin"></span><p>“You don't have to be perfect.<br>You just have to begin.”</p><small>— YOUR REMINDER</small></div>
+    </section>
+
+    <section class="dashboard">
+      <div class="section-heading"><div><p class="eyebrow">TODAY'S OVERVIEW</p><h2>Your day, in focus.</h2></div><span class="date-chip" id="dateChip"></span></div>
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-label">FOCUS TIME</span><strong id="focusTotal">0<span>m</span></strong><small>Time well spent</small></article>
+        <article class="stat-card"><span class="stat-label">SESSIONS</span><strong id="sessionTotal">0</strong><small>Small wins count</small></article>
+        <article class="stat-card"><span class="stat-label">DAILY GOAL</span><strong><span id="goalProgress">0</span><span class="unit">%</span></strong><div class="progress-track"><div id="goalBar"></div></div></article>
+      </div>
+    </section>
+
+    <section class="work-grid">
+      <article class="panel timer-panel">
+        <div class="panel-head"><div><p class="eyebrow">THE FOCUS ROOM</p><h2>Time to lock in.</h2></div><span class="pill"><i></i> FOCUS MODE</span></div>
+        <div class="timer-wrap">
+          <svg class="timer-ring" viewBox="0 0 240 240" aria-hidden="true"><circle class="ring-bg" cx="120" cy="120" r="106"/><circle class="ring-progress" id="timerProgress" cx="120" cy="120" r="106"/></svg>
+          <div class="timer-center"><span id="timerMode">FOCUS SESSION</span><strong id="timerDisplay">25:00</strong><small id="timerHint">One thing at a time.</small></div>
+        </div>
+        <div class="timer-actions"><button class="primary-button" id="startPause">Start focus</button><button class="secondary-button" id="resetTimer">Reset</button></div>
+        <div class="duration-row"><button class="duration active" data-minutes="25">25 min</button><button class="duration" data-minutes="45">45 min</button><button class="duration" data-minutes="60">60 min</button></div>
+      </article>
+
+      <article class="panel log-panel">
+        <div class="panel-head"><div><p class="eyebrow">KEEP A RECORD</p><h2>Study journal.</h2></div><span class="tiny-star">✳</span></div>
+        <form id="studyForm">
+          <label>SUBJECT<input id="subject" maxlength="35" placeholder="e.g. Biology" required></label>
+          <div class="form-row"><label>TIME SPENT (MIN)<input id="minutes" type="number" min="1" max="600" placeholder="45" required></label><label>MOOD<select id="mood"><option>Focused</option><option>Curious</option><option>Okay</option><option>Tired</option></select></label></div>
+          <label>QUICK NOTE<textarea id="note" rows="3" maxlength="180" placeholder="What did you learn today?"></textarea></label>
+          <button class="primary-button full-button" type="submit">Add to journal <span>↗</span></button>
+        </form>
+      </article>
+    </section>
+
+    <section class="journal-section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR RECENT WINS</p><h2>The study journal.</h2></div><button class="text-button" id="clearEntries">Clear entries ↗</button></div>
+      <div id="entries" class="entries"><div class="empty-state"><span>✳</span><p>Your first study session is waiting here.</p><small>Start the timer or add a journal entry.</small></div></div>
+    </section>
+    <footer><span>STUDYFLOW © 2026</span><span>BUILT FOR THE NEXT VERSION OF YOU <b>✳</b></span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
