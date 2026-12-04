@@ -9,7 +9,6 @@
 </p>
 **A calm, minimalist study dashboard to help you plan a session, stay
 focused and keep track of your progress.**
-:::
 
 ------------------------------------------------------------------------
 
