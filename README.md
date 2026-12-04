@@ -1,8 +1,5 @@
 ::: {align="center"}
 `<img src="assets/studyflow-banner.svg" alt="StudyFlow — Make room for deep focus" width="100%">`{=html}
-
-`<br>`{=html}
-
 [![Made with
 HTML](https://img.shields.io/badge/HTML-%20structure-E76F51?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS-styling-5686C5?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
